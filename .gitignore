@@ -1,0 +1,4 @@
+lomar_env/
+Dataset/mnist.csv
+*.pyd
+*.lib
